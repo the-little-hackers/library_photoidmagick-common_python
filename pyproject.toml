@@ -29,7 +29,7 @@ readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE.md"]
 authors = [
-    { name = "Daniel CAUNE", email = "daniel.caune@heritageobservatory.org" },
+    { name = "Daniel CAUNE", email = "daniel.caune@thelittlehackers.com" },
 ]
 keywords = ["cli", "biometric", "library", "passport", "photo"]
 requires-python = ">=3.12"
